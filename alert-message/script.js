@@ -10,10 +10,17 @@
 
 // const message = "hello";
 
-const accountId = 12222
+const accountId = 12222;
 let accountEmail = "abc@gmail.com";
-var accountPassword = "1234";
+let accountPassword = "1234";
 accountCity = "pyuthan";
 
+/* prefer not to use var for variable bcoz of issue in block scope and functional scope. */
+
 // accountId = 2; //not allowed
-console.log(accountId);
+
+accountEmail = "def@gmail.com";
+accountPassword = "3434";
+accountCity = "ktm";
+
+console.table({ accountId, accountEmail, accountPassword, accountCity });
